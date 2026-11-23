@@ -49,14 +49,14 @@ Busco evoluir continuamente por meio de projetos práticos, estudos e aplicaçã
 
 ## 📌 Projetos em destaque
 
-### 🔹 Projeto Spring Boot com MySQL
+### 🔹 [Projeto Spring Boot com MySQL](https://github.com/Rodrigo-TL/projeto-spring-boot-com-mysql)
 API REST desenvolvida com Java e Spring Boot para gerenciamento de alunos e usuários, utilizando Spring Data JPA e MySQL.
 
-### 🔹 Projeto Final Java Backend
+### 🔹 [Projeto Final Java Backend](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
 Projeto desenvolvido durante minha formação em Desenvolvimento Java, com aplicação prática de conceitos de backend.
 
-### 🔹 CRUD E-commerce Full Stack
-Projeto envolvendo desenvolvimento de aplicações, integração entre frontend e backend e consumo de API.
+### 🔹 [CRUD E-commerce Full Stack](https://github.com/Rodrigo-TL/crud-ecommerce-senai_InteracaoAPI_FullStack)
+Projeto envolvendo desenvolvimento frontend e integração com APIs, utilizando Angular.
 
 ---
 
