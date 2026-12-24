@@ -1,90 +1,131 @@
-# Olá, eu sou Rodrigo Leandro 👋
+# Rodrigo Leandro
 
-### Desenvolvedor Backend Java | Spring Boot | APIs REST | SQL
+### Java Backend | Systems Integration | Business Process Management
 
-🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas — formado  
-🎓 Engenharia de Software — em andamento  
-☕ Foco profissional em desenvolvimento Backend Java
+📍 Brasília, Brazil
 
----
-
-## Sobre mim
-
-Sou formado em **Análise e Desenvolvimento de Sistemas (ADS)** e atualmente estudante de **Engenharia de Software**.
-
-Meu foco profissional é o desenvolvimento **Backend com Java**, com aprofundamento no ecossistema **Spring**, desenvolvimento de APIs REST, persistência de dados e bancos de dados relacionais.
-
-Também possuo formação em **Desenvolvimento Java pelo SENAI**, onde desenvolvi projetos práticos utilizando tecnologias do ecossistema Java e Spring.
-
-Busco evoluir continuamente por meio de projetos práticos, estudos e aplicação de boas práticas de desenvolvimento de software.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Leandro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-leandro021/)
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🇺🇸 About Me
 
-### Backend
-- Java
-- Spring Boot
-- Spring Data JPA
-- Hibernate
-- APIs REST
+I have a background in IT project management, business process management (BPM), requirements analysis, risk assessment and systems integration.
 
-### Banco de dados
-- MySQL
-- SQL
+I hold a degree in Systems Analysis and Development and a postgraduate specialization (MBA) in Business Process Management. I am currently pursuing a bachelor's degree in Software Engineering.
 
-### Ferramentas
-- Git
-- GitHub
-- Maven
-- IntelliJ IDEA
+My technical focus is backend development with Java, Spring Boot, REST APIs, relational databases and systems integration.
 
-### Conhecimentos complementares
-- JavaScript
-- HTML
-- CSS
-- Python
+I am particularly interested in combining technology and business processes to improve operational efficiency and support decision-making.
 
 ---
 
-## 📌 Projetos em destaque
+## 🇧🇷 Sobre mim
 
-### 🔹 [Projeto Spring Boot com MySQL](https://github.com/Rodrigo-TL/projeto-spring-boot-com-mysql)
-API REST desenvolvida com Java e Spring Boot para gerenciamento de alunos e usuários, utilizando Spring Data JPA e MySQL.
+Possuo experiência em gestão de projetos de TI, gerenciamento de processos de negócios (BPM), levantamento de requisitos, gestão de riscos e integração de sistemas.
 
-### 🔹 [Projeto Final Java Backend](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
-Projeto desenvolvido durante minha formação em Desenvolvimento Java, com aplicação prática de conceitos de backend.
+Sou formado em Análise e Desenvolvimento de Sistemas, com MBA em Gerenciamento de Processos de Negócios e atualmente curso o bacharelado em Engenharia de Software.
 
-### 🔹 [CRUD E-commerce Full Stack](https://github.com/Rodrigo-TL/crud-ecommerce-senai_InteracaoAPI_FullStack)
-Projeto envolvendo desenvolvimento frontend e integração com APIs, utilizando Angular.
+Desenvolvo projetos independentes com foco em Backend Java, Spring Boot, APIs REST, bancos de dados relacionais e integração de sistemas.
 
----
-
-## 🎯 Atualmente estudando
-
-- Spring Boot
-- Desenvolvimento de APIs REST
-- Arquitetura de aplicações backend
-- Banco de dados e SQL
-- Testes automatizados
-- Boas práticas de desenvolvimento
-- Engenharia de Software
+Tenho interesse em aplicar a tecnologia na melhoria de processos organizacionais, na eficiência operacional e no apoio à tomada de decisão.
 
 ---
 
-## 📚 Formação
+## 🛠️ Technologies & Tools
 
-**Engenharia de Software**  
-UNINTER — em andamento
+### Backend Development
 
-**Análise e Desenvolvimento de Sistemas**  
-UNINTER — concluído
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Desenvolvedor Java**  
-SENAI — concluído
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
-## 📫 Contato: 61 98234-4468 / rodrigodqbrn@gmail.com
+## 💼 Professional Experience & Skills
 
-[LinkedIn](https://www.linkedin.com/in/rodrigo-leandro-12605b429/)
+- IT Project Management
+- Business Process Management (BPM)
+- Business Process Modeling and Improvement
+- Requirements Analysis
+- Systems Integration
+- Risk Assessment
+- Performance Indicators (KPIs)
+- Backend Development
+- REST API Development
+- Relational Databases
+
+---
+
+## 🚀 Featured Projects
+
+### [Student and User Management API](https://github.com/Rodrigo-TL/projeto-spring-boot-com-mysql)
+
+REST API developed with Java 21, Spring Boot, Spring Data JPA, Hibernate and MySQL.
+
+- Complete CRUD operations
+- Layered architecture
+- Constructor-based dependency injection
+- Database persistence
+- 16 manual regression tests using Postman
+
+### [Address Management API](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
+
+Backend application developed with Java, Spring Boot and MySQL for address management, data persistence and frontend integration.
+
+### [E-commerce Customer Management](https://github.com/Rodrigo-TL/crud-ecommerce-senai_InteracaoAPI_FullStack)
+
+Angular application integrating REST APIs for customer registration, retrieval, updates and deletion.
+
+---
+
+## 🎓 Education & Training
+
+**Bachelor's Degree in Software Engineering**  
+UNINTER | In progress
+
+**Degree in Systems Analysis and Development**  
+UNINTER | Completed
+
+**Postgraduate Specialization (MBA) in Business Process Management**  
+FAVENI | 750 hours | Completed
+
+**Java Developer**  
+SENAI | 200 hours | Completed
+
+**Python Developer**  
+SENAI | 200 hours | Completed
+
+---
+
+## 📚 Currently Learning
+
+- Software Engineering
+- Backend Architecture
+- Automated Testing
+- Database Management
+- Systems Integration
+- Software Design and Best Practices
+
+---
+
+## 🤝 Let's Connect
+
+I welcome opportunities to exchange knowledge and connect with professionals working in software development, systems integration and business process management.
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-leandro021/)
