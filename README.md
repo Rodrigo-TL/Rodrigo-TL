@@ -92,6 +92,10 @@ Backend application developed with Java, Spring Boot and MySQL for address manag
 
 Shopping cart application developed with Angular 21, TypeScript, RxJS and Bootstrap, featuring CRUD operations and REST API integration using JSON Server.
 
+### [Address Management Frontend](https://github.com/Rodrigo-TL/address-management-frontend)
+
+Web application developed with JavaScript, HTML and CSS, integrating the ViaCEP public API with a Spring Boot REST API for address registration, retrieval and deletion.
+
 ---
 
 ## 🎓 Education & Training
