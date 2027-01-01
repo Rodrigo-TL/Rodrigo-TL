@@ -84,7 +84,7 @@ REST API developed with Java 21, Spring Boot, Spring Data JPA, Hibernate and MyS
 - Database persistence
 - 16 manual regression tests using Postman
 
-### [Address Management API](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
+### [Address Management API](https://github.com/Rodrigo-TL/address-management-api)
 
 Backend application developed with Java, Spring Boot and MySQL for address management, data persistence and frontend integration.
 
