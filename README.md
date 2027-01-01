@@ -74,7 +74,7 @@ Tenho interesse em aplicar a tecnologia na melhoria de processos organizacionais
 
 ## 🚀 Featured Projects
 
-### [Student and User Management API](https://github.com/Rodrigo-TL/projeto-spring-boot-com-mysql)
+### [Student and User Management API](https://github.com/Rodrigo-TL/student-management-api)
 
 REST API developed with Java 21, Spring Boot, Spring Data JPA, Hibernate and MySQL.
 
