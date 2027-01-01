@@ -88,7 +88,7 @@ REST API developed with Java 21, Spring Boot, Spring Data JPA, Hibernate and MyS
 
 Backend application developed with Java, Spring Boot and MySQL for address management, data persistence and frontend integration.
 
-### [E-commerce Shopping Cart](https://github.com/Rodrigo-TL/crud-ecommerce-senai_InteracaoAPI_FullStack)
+### [E-commerce Shopping Cart](https://github.com/Rodrigo-TL/angular-shopping-cart)
 
 Shopping cart application developed with Angular 21, TypeScript, RxJS and Bootstrap, featuring CRUD operations and REST API integration using JSON Server.
 
